@@ -1,0 +1,43 @@
+## Commands & Permissions
+
+Here you will find all of the commands, how they work, and the required permissions for each.
+
+All commands require the base permission `menus.command.menu`.
+
+Aliases:
+* menus
+* menu
+
+### Syntax
+When showing usage parameters surrounded by `<>` are required and those surrounded by `()` are optional.
+
+### Help Command
+For the list of all commands just do /menus
+
+### List Command
+Lists all menus on the server.
+
+Usage: `/menus list`
+
+Permission: `menus.command.list`
+
+### Load Command
+Loads a menu from the config at <name>
+
+Usage: `/menus load <name>`
+
+Permission: `menus.command.load`
+
+### Open Command
+Opens the menu specified
+
+Usage: `/menus open <name>`
+
+Permission: `menus.command.open`
+
+### Reload Command
+Reloads the menu specified
+
+Usage: `/menus reload <name>`
+
+Permission: `menus.command.reload`
