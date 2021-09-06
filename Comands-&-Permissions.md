@@ -38,6 +38,8 @@ Permission: `menus.command.open`
 ### Reload Command
 Reloads the menu specified
 
+Use `/menus reload all` to reload ALL menus
+
 Usage: `/menus reload <name>`
 
 Permission: `menus.command.reload`
