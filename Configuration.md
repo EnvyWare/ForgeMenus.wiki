@@ -2,6 +2,8 @@
 
 Below you can find the example menu config:
 
+Added option `allow-natural-close`. When set to false it will only allow the player to exit the GUI upon clicking an item with %close%
+
 ```
 inventory:
     identifier: example_menu
