@@ -9,7 +9,7 @@ inventory:
     identifier: example_menu
     name: Example
     height: 2
-    close-commands: ['console:msg %forge_name% WELL DONE!', 'console:msg %forge_name%
+    close-commands: ['console:msg WELL DONE!', 'console:msg 
             Test', 'player:help', 'player:pay Envyful 1']
     items:
         one:
@@ -19,7 +19,16 @@ inventory:
             amount: 1
             name: This is an item name! §bBLUE
             lore: [§bLore line 1!, §bLore line 2!]
-            commands: ['console:kill %forge_name%', 'console:ban %forge_name% Test!', '%close%']
+            commands: ['console:bc test', 'console:ban Test!']
+            requirement: 'testing.one'
+            else:
+              positionX: 0
+              positionY: 0
+              type: 3
+              amount: 1
+              name: 'Item name&c!'
+              lore: [§bLore line 1!, §bLore line 3!]
+              commands: ['console:bc test', 'console:ban Test!']
 ```
 
 In the commands you can use any placeholders installed on your server for the ForgePlaceholderAPI.
