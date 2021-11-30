@@ -4,7 +4,7 @@ Below you can find the example menu config:
 
 Added option `allow-natural-close`. When set to false it will only allow the player to exit the GUI upon clicking an item with %close%
 
-```
+```yaml
 inventory:
     identifier: example_menu
     name: Example
