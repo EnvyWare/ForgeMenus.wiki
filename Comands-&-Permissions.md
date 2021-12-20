@@ -43,3 +43,10 @@ Use `/menus reload all` to reload ALL menus
 Usage: `/menus reload <name>`
 
 Permission: `menus.command.reload`
+
+### Force Open Command
+Opens the specified menu for the specified player
+
+Usage: `/menus forceopen <name> <player>`
+
+Permission: `menus.command.open.force`
