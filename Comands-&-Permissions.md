@@ -50,3 +50,11 @@ Opens the specified menu for the specified player
 Usage: `/menus forceopen <name> <player>`
 
 Permission: `menus.command.open.force`
+
+
+### Convert Command
+Converts the virtual chest menu at the given path to a forge menu's yaml file with the given file name.
+
+Usage: `/menus convert <file path> <new file path>`
+
+Permission: `menus.command.convert`
